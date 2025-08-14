@@ -1,0 +1,2 @@
+#### Single County LSTM - modeling data over time by county
+As a starting point, `single_county_lstm.ipynb` contains an LSTM for modeling prediction of drought score for Washington County, Oregon. This can easily be adapted to a different county but was chosen as an example. An example resulting model from this in the repo is `wa_county_lstm.pt`.
