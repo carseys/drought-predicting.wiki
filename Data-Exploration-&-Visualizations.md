@@ -1,0 +1,2 @@
+* See `data_exploration.ipynb` for various visualizations.
+* Visualization sections include: drought score histograms, washington county values over time, examination of periodicity in data, histograms, distributions of normalized values
